@@ -1,5 +1,5 @@
 # go-delay-queue
-go-delay-queue
+go-delay-queue [博客](https://blog.csdn.net/xuandaijian/article/details/107925860)
 
 ### 基于消息组件实现延迟队列
 
